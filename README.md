@@ -2,6 +2,12 @@
 
 Blog Pop 是一款为 Typora 设计的明亮手账风主题：奶油纸背景、粗黑描边、马克笔色块，以及醒目的代码块和引用样式。它与 Blog Pop 博客工作台的文章预览保持相近的排版观感。
 
+## 效果预览
+
+![Blog Pop Typora 主题：标题、重点、引用、列表与代码块](docs/screenshots/typora-theme.png)
+
+主题使用奶油纸底、马克笔笔触和粗黑边框建立清楚的内容层级。标题采用黄色手绘高亮，重点文字、引用、列表、代码块和侧边栏分别通过不同笔触与色彩区分，同时针对中英文混排的字体、字号和间距进行了调整。
+
 ## 特点
 
 - 奶油色纸张背景和高对比度黑色正文
@@ -78,8 +84,9 @@ git pull
 ## 文件结构
 
 ```text
-typora-themes/blog-pop.css   主题文件
-sh/install-typora-theme.sh  Linux 安装脚本
+docs/screenshots/typora-theme.png  主题效果预览
+typora-themes/blog-pop.css         主题文件
+sh/install-typora-theme.sh         Linux 安装脚本
 ```
 
 ## 兼容性说明
